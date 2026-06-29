@@ -1,0 +1,16 @@
+id,raw_prompt,task_type
+1,write about dogs,creative_writing
+2,fix my code,code_debugging
+3,explain,explanation
+4,make a report on sales,data_analysis
+5,summarize this,summarization
+6,plan a trip,planning
+7,analyze the data,data_analysis
+8,help me with my essay,creative_writing
+9,what is ai,explanation
+10,build a chart,visualization
+11,research climate change,research
+12,write a python script,code_generation
+13,give me ideas,brainstorming
+14,translate this text,translation
+15,compare two products,comparison
